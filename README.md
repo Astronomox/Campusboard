@@ -2,6 +2,8 @@
 
 Anonymous, AI-moderated discussion board for UNILAG students. Invite-only. One post at a time.
 
+Live: [unilagcampusboard.vercel.app](https://unilagcampusboard.vercel.app)
+
 ## What it is
 
 CampusBoard is a full-stack web app where UNILAG students post anonymously under stable cryptographic pseudonyms. Every post passes an AI moderation gate before reaching the public feed. Access is invite-only: a verified student gives you a code, you sign in with Google, enter the code, and you're in. The board is a swipeable one-post-at-a-time feed in a retro neo-brutalist UI.
