@@ -2,6 +2,8 @@
 
 Anonymous, AI-moderated discussion board for UNILAG students. Invite-only. One post at a time.
 
+Live: [campusboard-lilac.vercel.app](https://campusboard-lilac.vercel.app)
+
 ## What it is
 
 CampusBoard is a full-stack web app where UNILAG students post anonymously under stable cryptographic pseudonyms. Every post passes an AI moderation gate before reaching the public feed. Access is invite-only: a verified student gives you a code, you sign in with Google, enter the code, and you're in. The board is a swipeable one-post-at-a-time feed in a retro neo-brutalist UI.
@@ -189,7 +191,7 @@ Open `http://localhost:3000`. You'll see the landing page.
 1. Import the GitHub repo at vercel.com
 2. Set all env vars from `.env.example`
 3. Deploy
-4. Update Supabase URL Configuration:
+4. Update Supabase URL Configuration (replace `your-app.vercel.app` with your own Vercel domain):
    - Site URL: `https://your-app.vercel.app`
    - Redirect URLs: add `https://your-app.vercel.app/auth/callback`
 
